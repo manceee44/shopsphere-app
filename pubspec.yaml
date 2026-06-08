@@ -1,0 +1,41 @@
+name: interviewtask
+description: "Flutter Developer Technical Assignment - Products App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  dio: ^5.8.0+1
+  get_it: ^8.0.3
+  connectivity_plus: ^6.1.4
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo/task.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/task.png"
+
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logo/task.png"
